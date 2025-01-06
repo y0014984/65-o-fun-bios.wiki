@@ -11,7 +11,6 @@
 
 | Address | Length | Description |
 | --- | --- | --- |
-
 | $00 | 1 Bytes | lowByteZp |
 | $01 | 1 Bytes | highByteZp |
 | $F8-$F9 | 1 Word/2 Bytes | sourceAddr |
